@@ -1,0 +1,218 @@
+{
+  "registry": {
+    "model_name": "return_model",
+    "baseline_version": 3,
+    "v2_version": 4,
+    "production_version": 4
+  },
+  "selection_rule": "highest validation F1 (positive class); held-out used for reporting only",
+  "baseline_v1": {
+    "validation": {
+      "overall": {
+        "precision": 0.5,
+        "recall": 0.71875,
+        "f1": 0.5897435897435898,
+        "confusion_matrix": [
+          [
+            29,
+            23
+          ],
+          [
+            9,
+            23
+          ]
+        ],
+        "n": 84
+      },
+      "regular": {
+        "precision": 0.3870967741935484,
+        "recall": 0.7058823529411765,
+        "f1": 0.5,
+        "confusion_matrix": [
+          [
+            24,
+            19
+          ],
+          [
+            5,
+            12
+          ]
+        ],
+        "n": 60
+      },
+      "festival": {
+        "precision": 0.7333333333333333,
+        "recall": 0.7333333333333333,
+        "f1": 0.7333333333333333,
+        "confusion_matrix": [
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            11
+          ]
+        ],
+        "n": 24
+      }
+    },
+    "holdout": {
+      "overall": {
+        "precision": 0.5084745762711864,
+        "recall": 0.8108108108108109,
+        "f1": 0.625,
+        "confusion_matrix": [
+          [
+            34,
+            29
+          ],
+          [
+            7,
+            30
+          ]
+        ],
+        "n": 100
+      },
+      "regular": {
+        "precision": 0.28,
+        "recall": 0.5833333333333334,
+        "f1": 0.3783783783783784,
+        "confusion_matrix": [
+          [
+            30,
+            18
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "n": 60
+      },
+      "festival": {
+        "precision": 0.6764705882352942,
+        "recall": 0.92,
+        "f1": 0.7796610169491526,
+        "confusion_matrix": [
+          [
+            4,
+            11
+          ],
+          [
+            2,
+            23
+          ]
+        ],
+        "n": 40
+      }
+    }
+  },
+  "random_forest_v2": {
+    "validation": {
+      "overall": {
+        "precision": 0.7142857142857143,
+        "recall": 0.78125,
+        "f1": 0.746268656716418,
+        "confusion_matrix": [
+          [
+            42,
+            10
+          ],
+          [
+            7,
+            25
+          ]
+        ],
+        "n": 84
+      },
+      "regular": {
+        "precision": 0.6470588235294118,
+        "recall": 0.6470588235294118,
+        "f1": 0.6470588235294118,
+        "confusion_matrix": [
+          [
+            37,
+            6
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "n": 60
+      },
+      "festival": {
+        "precision": 0.7777777777777778,
+        "recall": 0.9333333333333333,
+        "f1": 0.8484848484848485,
+        "confusion_matrix": [
+          [
+            5,
+            4
+          ],
+          [
+            1,
+            14
+          ]
+        ],
+        "n": 24
+      }
+    },
+    "holdout": {
+      "overall": {
+        "precision": 0.5686274509803921,
+        "recall": 0.7837837837837838,
+        "f1": 0.6590909090909091,
+        "confusion_matrix": [
+          [
+            41,
+            22
+          ],
+          [
+            8,
+            29
+          ]
+        ],
+        "n": 100
+      },
+      "regular": {
+        "precision": 0.29411764705882354,
+        "recall": 0.4166666666666667,
+        "f1": 0.3448275862068966,
+        "confusion_matrix": [
+          [
+            36,
+            12
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "n": 60
+      },
+      "festival": {
+        "precision": 0.7058823529411765,
+        "recall": 0.96,
+        "f1": 0.8135593220338984,
+        "confusion_matrix": [
+          [
+            5,
+            10
+          ],
+          [
+            1,
+            24
+          ]
+        ],
+        "n": 40
+      }
+    },
+    "best_params": {
+      "n_estimators": "200",
+      "max_depth": "6",
+      "min_samples_leaf": "3"
+    }
+  }
+}

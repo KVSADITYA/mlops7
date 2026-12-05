@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+joblib
+mlflow
+prefect
+fastapi
+uvicorn
+pydantic
+requests
+httpx
+pytest
